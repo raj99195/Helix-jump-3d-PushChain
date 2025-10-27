@@ -26,13 +26,7 @@ Guide the ball through rotating platforms, avoid dangerous zones, and aim for th
 - Pass through multiple platforms for **combo bonus**
 
 
-1 Play the game
-Press ▶ Play in Unity Editor
 
-Or build for Webgl via File > Build Settings
-
-📸 Screenshots
-Gameplay	Level Transition
 
 📜 License
 This project is licensed under the MIT License – feel free to use, modify, and distribute.
